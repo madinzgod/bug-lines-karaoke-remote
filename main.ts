@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Bug: taxi app charged me for a no-show — I got into the wrong taxi and waved at mine";
+  "Bug: taxi app charged me for a no-show — I paid the wrong taxi and waved at mine";
 
 // Gate guard: the sealed scorer only judges 1–200 characters.
 if (line.length < 1 || line.length > 200) {
