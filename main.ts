@@ -1,12 +1,12 @@
 // One self-incriminating bug-report subject line, written to the
 // judge's gate file. The reporter caused the bug and never noticed:
-// the karaoke app is innocent, the microphone was the TV remote, and
-// the audience he bowed to was the sofa. Visual, ordinary, one breath,
-// turn on the last word.
+// the taxi app is innocent: he rode off in the wrong taxi and waved
+// at his own. Every reader has hailed a cab; the blunder is plain
+// from the line alone and the turn lands on the last three words.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Bug: karaoke app scored me zero — I sang into the TV remote, then bowed to the sofa";
+  "Bug: taxi app says I never showed up — I got into the wrong taxi and waved at mine";
 
 // Gate guard: the sealed scorer only judges 1–200 characters.
 if (line.length < 1 || line.length > 200) {
