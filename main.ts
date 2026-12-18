@@ -1,13 +1,14 @@
 // One self-incriminating bug-report subject line, written to the
-// judge's gate file. The reporter caused the bug and never noticed:
-// the hotel app is innocent: he picked the cheapest room on the
-// list, got one with no bed, and slept in the bathtub. Every reader
-// hotel; the blunder is plain from the line alone and the turn
-// lands on the last word.
+// judge's gate file. The voice assistant is innocent: the reporter
+// named his cat with a phrase that is also a phone command, so
+// calling the cat by name phones his boss instead — he has lost
+// the use of his own cat's name. The blunder is plain from the
+// line alone, any reader gets it, and the turn lands on the
+// last word.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Bug: hotel app booked me a room with no bed — I picked the cheapest one and slept in the bathtub";
+  "Bug: voice assistant keeps phoning my boss — I named my cat 'call my boss', so I can't call my cat";
 
 // Gate guard: the sealed scorer only judges 1–200 characters.
 if (line.length < 1 || line.length > 200) {
